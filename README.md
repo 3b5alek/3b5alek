@@ -7,6 +7,9 @@ I build things to learn how they work: a voting system that survives a crashed n
 **[Distributed Voting System](https://github.com/3b5alek/distributed-voting-system)** · Python, Flask, sockets
 Four nodes agree on every vote with no central server, even if one crashes. Uses Bracha broadcast, Ed25519 signatures and logical clocks.
 
+**[3b5alek's Cars](https://github.com/3b5alek/3b5aleks-cars)** · Java, NeoForge
+A Minecraft mod with 34 vehicles built from parts, plus roads and a fuel industry to run them. Early test version.
+
 **[Enviiro](https://github.com/3b5alek/envirro)** · Java, JSP, Apache Derby
 A natural disaster information site. Scientists submit reports, admins publish them, and visitors read them by disaster type.
 
